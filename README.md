@@ -39,6 +39,12 @@ Open [http://localhost:3000](http://localhost:3000). The `/setup` page explains 
 
 `components/public/Label.tsx` is a shared label used by the form components.
 
+## Chord in Paper
+
+Chord is also a public [Paper](https://paper.design) file: **[Chord on Paper](https://app.paper.design/file/01M9Z6KK2R1FPTRGTDX44566JJ)**. Every component above is a real Paper component, with props for its variants and states, on pages that follow the same categories. The colour, type and radius tokens match `styles/` 1:1, so retheming the accent tokens restyles everything.
+
+Paper doesn't let people outside a team duplicate a file, so the repo ships a kit in [`paper/`](paper/). Point an agent that has the Paper MCP at `paper/IMPORT.md` and it rebuilds the whole file in your own Paper account.
+
 ## Project structure
 
 | Path | What's in it |
