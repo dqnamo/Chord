@@ -9,16 +9,6 @@ export type ShowcaseCategory =
   | "Feedback"
   | "Layout";
 
-export const SHOWCASE_CATEGORY_ORDER: ShowcaseCategory[] = [
-  "Buttons & Actions",
-  "Forms & Inputs",
-  "Overlays",
-  "Navigation",
-  "Data Display",
-  "Feedback",
-  "Layout",
-];
-
 export type ShowcasePreviewTab = {
   value: string;
   label: string;

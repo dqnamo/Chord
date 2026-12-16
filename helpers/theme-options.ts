@@ -42,7 +42,3 @@ export const THEME_COLOR_OPTIONS = {
 export type ThemeColorAxis = keyof typeof THEME_COLOR_OPTIONS;
 export type ThemeColorValue<TAxis extends ThemeColorAxis> =
   (typeof THEME_COLOR_OPTIONS)[TAxis]["values"][number]["id"];
-
-export function getThemeColorIds(axis: ThemeColorAxis) {
-  return THEME_COLOR_OPTIONS[axis].values.map((option) => option.id);
-}
