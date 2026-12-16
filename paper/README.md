@@ -33,8 +33,8 @@ pixel on all 57 artboards, with the same tokens, components, pages and positions
 
 - **37 tokens:** the grayscale and accent (Radix teal) scales, the red danger scale, Inter and
   JetBrains Mono, and radii. Change the 12 `--color-accent-*` tokens to retheme everything.
-- **83 components** with props for their variants and states, e.g. a Button with `variant`,
-  `size` and `state`, or a Select you can open and fill with your own options.
+- **83 components** with props for their variants and states, e.g. a Button with `variant`
+  and `state`, or a Select you can open and fill with your own options.
 - **9 pages:** Cover, Foundations (colour, type and shape), then Buttons & Actions, Forms &
   Inputs, Overlays, Navigation, Data Display, Feedback and Layout, with one artboard per
   component showing its variants and states.
